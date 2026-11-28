@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HappyVPN 隐私政策</title>
+<style>
+:root{color-scheme:light dark}body{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem;font:1rem/1.8 system-ui,sans-serif}header{border-bottom:1px solid #8894;padding-bottom:1rem}h1{line-height:1.25}h2{font-size:1.25rem;margin:2rem 0 .4rem}p{margin:.6rem 0}li{margin:.4rem 0}a{color:#1962ba}@media(prefers-color-scheme:dark){a{color:#91bdff}}
+</style><main><header><h1>HappyVPN 隐私政策</h1><p>适用于 HarmonyOS 版 HappyVPN<br>更新及生效日期：2026 年 11 月 28 日</p></header>
+<p>HappyVPN 由刘靖源开发。您可以在设备上管理代理配置，并选择由哪些服务处理您的网络连接。应用不含广告 SDK 或第三方商业统计 SDK，开发者不设用于建立用户画像的遥测服务器。</p>
+<h2>连接 VPN 时，谁会收到数据？</h2>
+<p>您授权并开启 VPN 后，应用按照当前配置处理网络流量。直连请求发往目标服务，代理请求经过配置指定的节点，域名查询按 DNS 规则发往相应解析服务。这些服务可能看到连接来源、目标或查询域名，具体取决于路由和加密方式。</p>
+<p>如果您自行启用 HTTPS 解密并信任相应证书，匹配规则的 HTTPS 内容可在设备上解密，供您配置的规则或脚本处理。请确认所用证书、规则和脚本的来源。</p>
+<h2>配置、订阅与诊断</h2>
+<p>配置方案、订阅地址、节点凭据、规则草稿、应用访问策略和 WebDAV 设置默认保存在设备的应用沙箱。更新订阅或地理规则数据时，应用会访问相应配置指定的来源。通过系统选择的二维码图片在设备上解码，扫码、粘贴、文件选择与分享由您主动发起。</p>
+<p>连接诊断可包含目标地址、命中规则、代理链、传输字节数和耗时。常规诊断不记录 HTTPS 明文正文。分享高级诊断前，请检查其中的节点地址等信息。导出的备份由您选择位置保存，可能包含凭据。</p>
+<h2>您可选择开启的外部服务</h2>
+<ul><li><strong>华为账号与云空间。</strong>您主动登录或使用同步时，应用使用华为账号标识（OpenID、UnionID）及昵称或脱敏显示名区分账号和同步配置。配置副本在设备上使用 AES-256-GCM 加密后写入个人华为云空间的应用专属目录，开发者无法解密该副本。</li>
+<li><strong>华为消息推送。</strong>开启推送后，应用通过华为 Push Kit 获取推送令牌，用于订阅或同步状态提醒。绑定账号时使用经 SHA-256 处理的账号标识。本地最多保留最近 20 条消息。您可以在「设置 → 消息推送」关闭推送或注销令牌。</li>
+<li><strong>WebDAV。</strong>使用 WebDAV 同步时，应用使用您填写的地址和凭据访问该服务。远端副本由对应服务保存，您可在该服务中管理。</li></ul>
+<h2>系统权限及用途</h2>
+<ul><li><strong>网络访问（INTERNET）</strong>用于代理连接、订阅与规则更新，以及您启用的同步和推送。</li><li><strong>网络状态（GET_NETWORK_INFO）</strong>用于识别网络切换并恢复 VPN 连接。</li><li><strong>Wi-Fi 信息（GET_WIFI_INFO）</strong>用于按当前 Wi-Fi 名称匹配您设置的场景。应用不读取 Wi-Fi 密码、不保存 BSSID，也不扫描周边网络。</li><li><strong>证书管理（ACCESS_CERT_MANAGER）</strong>用于在您操作时打开系统 CA 证书安装或卸载确认页，由您确认。</li></ul>
+<h2>管理与删除数据</h2><p>您可以删除配置方案、清理规则草稿、断开 VPN，或在系统应用管理中清除 HappyVPN 的本地数据。您可以在应用设置中取消华为账号本地授权，也可前往系统的华为账号设置管理授权。已导出的文件、已分享的诊断和远端备份需在对应位置另行管理。</p>
+<h2>联系我们</h2><p>如需咨询数据处理方式或提出隐私请求，可通过「设置 → 问题反馈」，或联系开发者及隐私保护联系人刘靖源：<a href="mailto:fanxu1218@hotmail.com">fanxu1218@hotmail.com</a>。</p>
+</main></html>
